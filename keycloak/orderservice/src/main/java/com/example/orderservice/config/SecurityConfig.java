@@ -24,8 +24,8 @@ public class SecurityConfig {
     public SecurityFilterChain filterChain(HttpSecurity http) {
         return http.authorizeHttpRequests(auth -> auth
                         .requestMatchers("/api/public").permitAll()
-//                        .requestMatchers("/api/admin").hasRole("ADMIN")
-//                        .requestMatchers("/api/orders").hasAnyRole("USER", "ADMIN")
+                        .requestMatchers("/api/admin").hasRole("ADMIN")
+                        .requestMatchers("/api/orders").hasAnyRole("USER", "ADMIN")
                         .anyRequest().authenticated())
                 .oauth2ResourceServer(oauth -> oauth
                         .jwt(jwt -> jwt.jwtAuthenticationConverter(jwtAuthenticationConverter())))

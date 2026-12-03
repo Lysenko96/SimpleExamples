@@ -6,13 +6,13 @@ spring:
   security:
     oauth2:
       client:
-        registration:
-          keycloak:
-            client-id: web-bff
-            client-secret: nQRw6cIldMhyMLNl1KVAFUieRJyOz0A2aaQfqby1qNt8N5VqiRYqHEXRUFwNk0714qqxQQQrfl1kToXfUGhwKJ
-            authorization-grant-type: authorization_code
-            redirect-uri: http://localhost:8083/login/oauth2/code/keycloak
-            scope: openid,profile,email
+#        registration:
+#          keycloak:
+#            client-id: web-bff
+#            client-secret: nQRw6cIldMhyMLNl1KVAFUieRJyOz0A2aaQfqby1qNt8N5VqiRYqHEXRUFwNk0714qqxQQQrfl1kToXfUGhwKJ
+#            authorization-grant-type: authorization_code
+#            redirect-uri: http://localhost:8083/login/oauth2/code/keycloak
+#            scope: openid,profile,email
         provider:
           keycloak:
             issuer-uri: http://localhost:8081/realms/demo
